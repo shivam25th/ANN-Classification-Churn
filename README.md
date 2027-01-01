@@ -1,4 +1,4 @@
-# 🏦 Bank Customer Churn Prediction Using ANN
+# 🏦 Banking Customer Churn Prediction Using ANN
 
 An end-to-end Deep Learning project that predicts whether a bank customer is likely to leave the bank using an Artificial Neural Network (ANN), integrated with an interactive Streamlit web application.
 
